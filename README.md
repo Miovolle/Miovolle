@@ -1,8 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:3B82F6&height=200&section=header&text=Miovolle&fontSize=60&fontColor=E0F2FE&animation=fadeIn&desc=Full-Stack%20Developer%20|%20Network%20%26%20IoT%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
+# Hi, I'm Miovolle 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Laravel+%26+CodeIgniter+4+Learner;Network+Engineering+%2B+IoT;Building+an+Auto+Fish+Feeder+System" />
+
+<img src="https://komarev.com/ghpvc/?username=Miovolle&label=Profile+Views&color=3B82F6&style=flat" />
+&nbsp;
+<img src="https://img.shields.io/badge/Status-Student%20%2F%20Open%20to%20Freelance-3B82F6?style=flat" />
 
 </div>
 
@@ -40,7 +44,7 @@ static const struct {
 
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/mastah.kiritod?locale=id_ID)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/exiclly)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muamar-firman-ardani-143707322?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![LinkedIn](https://www.linkedin.com/in/muamar-firman-ardani-143707322?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/HF3dU3zZ)
 
 </td>
@@ -53,31 +57,14 @@ static const struct {
 
 ### 🔧 Currently Building
 
-</div>
-
-<table width="100%">
-<tr>
-<td width="60%" valign="top">
-
 **Auto Fish Feeder System**
-An IoT-based automatic fish feeding system combining hardware sensors with a scheduled control system — built to explore practical Network Engineering + IoT integration.
+An IoT-based automatic fish feeding system combining hardware sensors with a scheduled control system — exploring practical Network Engineering + IoT integration.
 
 `IoT` `Embedded-C` `Automation`
 
-</td>
-<td width="40%" valign="top" align="center">
+DESIGN CIRCUIT → PROGRAM MICROCONTROLLER → TEST & DEPLOY
 
-**Workflow**
-
-🔵 `DESIGN CIRCUIT`
-&nbsp;&nbsp;&nbsp;⋮
-🔵 `PROGRAM MICROCONTROLLER`
-&nbsp;&nbsp;&nbsp;⋮
-🔵 `TEST & DEPLOY`
-
-</td>
-</tr>
-</table>
+</div>
 
 <br>
 
@@ -108,8 +95,26 @@ An IoT-based automatic fish feeding system combining hardware sensors with a sch
 
 <div align="center">
 
-*"Kadang slice of life, kadang action — hidup emang gitu deh."*
+### 🏆 Trophies
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:0F172A&height=100&section=footer" width="100%"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Miovolle&theme=algolia&no-frame=true&column=4&margin-w=10&margin-h=10" />
+
+</div>
+
+<br>
+
+<div align="center">
+
+### 📈 Activity Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Miovolle&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=60A5FA&line=3B82F6&point=E0F2FE" width="100%"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+*"Kadang slice of life, kadang action — hidup emang gitu deh."*
 
 </div>
