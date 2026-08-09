@@ -55,9 +55,8 @@ static const struct {
 
 <div align="center">
 
-### 🎬 Now Playing
 
-<img src="https://tenor.com/7srw.gif" width="400"/>
+<img src="<div class="tenor-gif-embed" data-postid="14131620" data-share-method="host" data-aspect-ratio="1.77326" data-width="100%"><a href="https://tenor.com/view/satou-matsuzaka-sato-anime-flower-gif-14131620">Satou Matsuzaka GIF</a>from <a href="https://tenor.com/search/satou-gifs">Satou GIFs</a></div> <script type="text/javascript" async src="https://tenor.com/embed.js"></script>" width="400"/>
 
 </div>
 
