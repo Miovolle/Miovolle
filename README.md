@@ -1,12 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1E293B&height=180&section=header&text=Hi,%20I'm%20Miovolle%20👋&fontSize=42&fontColor=60A5FA&animation=fadeIn" />
+# Hi, I'm Miovolle 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Laravel+%26+CodeIgniter+4+Learner;Network+Engineering+%2B+SDN;Building+an+Auto+Fish+Feeder+System" />
+
+<img src="https://media1.tenor.com/m/6EKxfFHNfvIAAAAC/satou-matsuzaka.gif" width="280" style="border-radius:12px; border:2px solid #3B82F6;"/>
 
 <img src="https://komarev.com/ghpvc/?username=Miovolle&label=Profile+Views&color=3B82F6&style=flat" />
 &nbsp;
 <img src="https://img.shields.io/badge/Status-Student%20%2F%20Open%20to%20Freelance-3B82F6?style=flat" />
+&nbsp;
+<img src="https://img.shields.io/badge/Education-Computer%20Engineering-3B82F6?style=for-the-badge" />
 
 </div>
 
@@ -20,6 +24,7 @@
 // bio.c — miovolle
 static const struct {
     const char *status;
+    const char *education;
     const char *location;
     const char *languages[3];
     const char *learning[2];
@@ -28,6 +33,7 @@ static const struct {
     const char *favorites[3];
 } miovolle = {
     .status     = "Student / Open to Freelance",
+    .education  = "Computer Engineering (D3), POLIJE",
     .location   = "Banyuwangi, East Java, ID",
     .languages  = {"C", "PHP", "Python"},
     .learning   = {"Laravel", "CodeIgniter 4"},
@@ -54,14 +60,6 @@ static const struct {
 <br>
 
 <div align="center">
-<img src="https://media1.tenor.com/m/6EKxfFHNfvIAAAAC/satou-matsuzaka.gif" width="320" style="border-radius:12px; border:2px solid #3B82F6;"/>
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:1E293B,100:0D1117&height=2&section=header" width="100%"/>
 
 ### 🔧 Currently Building
 **Auto Fish Feeder System**
@@ -125,5 +123,3 @@ An IoT-based automatic fish feeding system combining hardware sensors with a sch
 *"Not every story needs to be loud to be meaningful."*
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1E293B&height=100&section=footer" />
