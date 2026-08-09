@@ -4,14 +4,17 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Laravel+%26+CodeIgniter+4+Learner;Network+Engineering+%2B+SDN;Building+an+Auto+Fish+Feeder+System" />
 
-<img src="https://media1.tenor.com/m/6EKxfFHNfvIAAAAC/satou-matsuzaka.gif" width="280" style="border-radius:12px; border:2px solid #3B82F6;"/>
+<br><br>
+
+<img src="https://media1.tenor.com/m/6EKxfFHNfvIAAAAC/satou-matsuzaka.gif" width="340" />
+
+<br><br>
 
 <img src="https://komarev.com/ghpvc/?username=Miovolle&label=Profile+Views&color=3B82F6&style=flat" />
 &nbsp;
 <img src="https://img.shields.io/badge/Status-Student%20%2F%20Open%20to%20Freelance-3B82F6?style=flat" />
 &nbsp;
-<img src="https://img.shields.io/badge/Education-Computer%20Engineering-3B82F6?style=for-the-badge" />
-
+<img src="https://img.shields.io/badge/Education-Computer%20Engineering-3B82F6?style=flat" />
 </div>
 
 <br>
@@ -120,6 +123,6 @@ An IoT-based automatic fish feeding system combining hardware sensors with a sch
 
 <div align="center">
 
-*"Not every story needs to be loud to be meaningful."*
+*"Some things in life aren't meant to be understood right away — you learn them slowly, the way you learn how to love."*
 
 </div>
