@@ -44,12 +44,22 @@ static const struct {
 
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/mastah.kiritod?locale=id_ID)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/exiclly)
-[![LinkedIn](https://www.linkedin.com/in/muamar-firman-ardani-143707322?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muamar-firman-ardani-143707322?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/HF3dU3zZ)
 
 </td>
 </tr>
 </table>
+
+<br>
+
+<div align="center">
+
+### 🎬 Now Playing
+
+<img src="https://tenor.com/7srw.gif" width="400"/>
+
+</div>
 
 <br>
 
