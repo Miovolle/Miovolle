@@ -122,7 +122,7 @@ An IoT-based automatic fish feeding system combining hardware sensors with a sch
 
 <div align="center">
 
-*"Some things in life aren't meant to be understood right away — you learn them slowly, the way you learn how to love."*
+*"Not every story needs to be loud to be meaningful."*
 
 </div>
 
